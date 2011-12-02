@@ -17,6 +17,7 @@ Files and what they do in query-wrangler.
     forms/form.query-list.inc: WP class for admin table lists  
     forms/form.query-create.inc: Create new query form  
     forms/form.query-field.inc: Single field on query-edit form  
+    forms/form.query-filters.inc:  Forms for Filters   
     
     
     images/ - Necessary admin images  
