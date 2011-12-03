@@ -4,18 +4,19 @@ Some basic description and examples for how template wrangler works.
      * Example template architecture
      *
      * @param $templates array Passed from the filter hook from WP
-     *        $templates['function_name'] = array(
-     *          'files' => array(
-     *            'first-template-to-look-for.php',
-     *            'second-template-to-look-for.php'
-     *            ),
-     *          'default_path' => '/folder/location/of/default/template',
-     *          'arguments' => array(
-     *            'argument-1' => 'argument-1's default value',
-     *            'argument-2' => 'argument-2's default value',
-     *          )
-     *        )
-     *
+     
+              $templates['function_name'] = array(
+                'files' => array(
+                  'first-template-to-look-for.php',
+                  'second-template-to-look-for.php'
+                  ),
+                'default_path' => '/folder/location/of/default/template',
+                'arguments' => array(
+                  'argument-1' => 'argument-1's default value',
+                  'argument-2' => 'argument-2's default value',
+                )
+              )
+      
      *  @return array All template arrays filtered so far by Wordpress' filter hook
      */
     /*
