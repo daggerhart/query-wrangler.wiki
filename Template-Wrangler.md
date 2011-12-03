@@ -1,5 +1,11 @@
-Some basic description and examples for how template wrangler works.
+Template Wrangler is my utility system that works similarly to drupal's hook_theme()
 
+### Tips:
+
+* All keys in the argument array become variables in the template file
+
+
+### Examples
     /*
      * Example template architecture
      *
