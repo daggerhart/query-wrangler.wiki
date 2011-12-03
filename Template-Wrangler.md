@@ -1,9 +1,9 @@
 Template Wrangler is my utility system that works similarly to drupal's hook_theme()
 
-### Tips:
+### Tips & Notes:
 
 * All keys in the argument array become variables in the template file
-
+* The Wordpress filter hook is `tw_template`
 
 ### Examples
     /*
