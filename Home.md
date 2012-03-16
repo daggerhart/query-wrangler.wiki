@@ -1,6 +1,6 @@
 Welcome to the Query-Wrangler wiki!
 
-* [[Template Files]]
+* [[Templating]]
 * [[Hooks]]
 * [[Handlers]]
 * [[Example Field]]
