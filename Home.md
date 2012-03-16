@@ -1,7 +1,9 @@
 Welcome to the Query-Wrangler wiki!
 
-[[Template Wrangler]]
-
 * [[Template Files]]
+* [[Hooks]]
 * [[Handlers]]
-* * [[Fields]]
+* [[Example Field]]
+* [[Example Sort Option]]
+* [[Example Filter]]
+* [[Example Contextual Filter]]
