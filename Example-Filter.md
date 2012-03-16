@@ -51,7 +51,7 @@ function qw_filter_example($filters)
  * Example of custom filter form.
  *
  * @param $filter - This filter's settings and saved values
-                    Values stored in $filter['values']
+ *                  Values stored in $filter['values']
  */
 function qw_filter_example_form_callback($filter)
 { ?>
@@ -67,7 +67,7 @@ function qw_filter_example_form_callback($filter)
  *
  *  @param  &$args - The WP_Query arguments being built
  *  @param  $filter - This filter's settings and saved values
-                      Values stored in $filter['values']
+ *                    Values stored in $filter['values']
  */
 function qw_filter_example_query_args(&$args, $filter){
   $args['some_wp_query_argument'] = $filter['values']['my_setting'];
@@ -77,14 +77,17 @@ function qw_filter_example_query_args(&$args, $filter){
  * Filter exposed form
  *
  *  @param  $filter - This filter's settings and values
-                      Values stored in $filter['values']
+ *                    Values stored in $filter['values']
+ *  @param  $values - Submitted values for this exposed_key
  */
-function qw_filter_example_exposed_form($filter)
+function qw_filter_example_exposed_form($filter, $values)
 {
-  // get submitted data with this easy function call
-  $submitted = qw_exposed_submitted_data();
-  // default to filter values
-  $values = ($submitted[$filter['exposed_key']]) ? $submitted[$filter['exposed_key']] : $filter['values']['post_ids'];
+  // default values
+  if (isset($filter['values']['exposed_default_values'])){
+    if (is_null($values)){
+      $values = $filter['values']['post_ids'];
+    }
+  }
   ?>
     <input type="text"
            name="<?php print $filter['exposed_key']; ?>"
@@ -97,21 +100,34 @@ function qw_filter_example_exposed_form($filter)
  *
  *  @param  &$args - The WP_Query args being built
  *  @param  $filter - This filter's settings and values
-                      Values stored in $filter['values']
-    @param  $value - The submitted value for this exposed filter
-                     Equivalent to $t = qw_exposed_submitted_data(); $t[$filter['exposed_key']];
+ *                    Values stored in $filter['values']
+ *  @param  $values - The submitted value for this exposed filter
+ *                   Equivalent to $d = qw_exposed_submitted_data(); $d[$filter['exposed_key']];
  */
-function qw_filter_example_exposed_process(&$args, $filter, $value){
-  if(!empty($value)){
-    $args['some_wp_query_argument'] = $value;
+function qw_filter_example_exposed_process(&$args, $filter, $values){
+  // default values if submitted is empty
+  if(isset($filter['values']['exposed_default_values'])){
+    if (empty($values)){
+      $values = $filter['values']['my_setting'];
+    }
+  }
+
+  // check allowed values
+  if (isset($filter['values']['exposed_limit_values'])){
+    if ($values == $filter['values']['my_setting']){
+      $args['some_wp_query_argument'] = $values;
+    }
+  }
+  else {
+    $args['some_wp_query_argument'] = $values;
   }
 }
 
 /*
- * Example addtitional settings for an exposed form
+ * Example additional settings for an exposed form
  *
  *  @param  $filter - This filter's settings and values
-                      Values stored in $filter['values']
+ *                    Values stored in $filter['values']
  */
 function qw_filter_example_exposed_settings_form($filter)
 {
