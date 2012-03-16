@@ -1,16 +1,16 @@
-==Fields==
+###Fields
 
 Fields are a means of outputing specific data for a post.   All field callbacks are executed within a WP loop, so common WP functions like get_the_title() will work.
 
 
-==Sort Options==
+###Sort Options
 
 Sort Options alter the order of posts returned by a query.  They are generally very simple key/value pairs.
 The default sort options provided by Query Wrangler are based on the default available WP_Query parameters.
 [WP_Query Order Reference](http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters)
 
 
-==Filters==
+###Filters
 
 Filters account for all other WP_Query parameters that aren't related to Order. Some WP_Query parameters are simple key/value pairs, such as `post_parent`, while others are much more complex, such as Taxonomy.
 
@@ -21,7 +21,7 @@ Filters account for all other WP_Query parameters that aren't related to Order. 
 [WP_Query Taxonomy Reference](http://codex.wordpress.org/Class_Reference/WP_Query#Taxonomy_Parameters)
 
 
-==Contextual Filters==
+###Contextual Filters
 
 Contextual Filters are very similar to Filters in the sense that their purpose is to handle both simple and complex WP_Query parameters that are not related to Order.
   
