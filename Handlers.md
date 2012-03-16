@@ -7,6 +7,7 @@ Fields are a means of outputing specific data for a post.   All field callbacks 
 
 Sort Options alter the order of posts returned by a query.  They are generally very simple key/value pairs.
 The default sort options provided by Query Wrangler are based on the default available WP_Query parameters.
+
 [WP_Query Order Reference](http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters)
 
 
