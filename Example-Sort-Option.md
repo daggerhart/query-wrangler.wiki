@@ -1,4 +1,5 @@
 This sort option example doesn't really do anything except send a key/value pair to WP_Query().
+
 ````
 <?php
 // add default field styles to the filter
