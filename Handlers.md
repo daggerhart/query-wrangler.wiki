@@ -11,6 +11,7 @@ The default sort options provided by Query Wrangler are based on the default ava
 
 [WP_Query Order Reference](http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters)
 
+[[Example Sort Option]]
 
 ###Filters
 
@@ -22,9 +23,12 @@ Filters account for all other WP_Query parameters that aren't related to Order. 
 **Complex Filters with key -> array relationship.**
 [WP_Query Taxonomy Reference](http://codex.wordpress.org/Class_Reference/WP_Query#Taxonomy_Parameters)
 
+[[Example Filter]]
 
 ###Contextual Filters
 
 Contextual Filters are very similar to Filters in the sense that their purpose is to handle both simple and complex WP_Query parameters that are not related to Order.
   
 Contextual Filters differ from Filters in that an admin does not provide a value for the filter in the admin interface, but rather the Contextual Filter determines the value of the filter based on the global $wp_query object.
+
+[[Example Contextual Filter]]
