@@ -1,7 +1,8 @@
 ###Fields
 
-Fields are a means of outputing specific data for a post.   All field callbacks are executed within a WP loop, so common WP functions like get_the_title() will work.
+Fields are a means of outputting specific data for a post.   All field callbacks are executed within a WP loop, so common WP functions like get_the_title() will work.
 
+[[Example Field]]
 
 ###Sort Options
 
