@@ -84,7 +84,9 @@ function qw_filter_example_exposed_form($filter, $values)
 {
   // default values
   if (isset($filter['values']['exposed_default_values'])){
-    $values = $filter['values']['post_ids'];
+    if (is_null($values)){
+      $values = $filter['values']['post_ids'];
+    }
   }
   ?>
     <input type="text"
